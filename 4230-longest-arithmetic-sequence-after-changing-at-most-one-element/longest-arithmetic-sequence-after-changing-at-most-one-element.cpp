@@ -24,4 +24,4 @@ public:
 
         return min(ans, n - 1) + 1;
     }
-};
+}; 
