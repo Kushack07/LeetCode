@@ -1,16 +1,16 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        int n= nums.size();
-        unordered_map<int,int>mp;
-        for(int x : nums){
-            mp[x]++;
+        int n = nums.size();
+        unordered_map<int,int> mp ; 
+        for(int n  : nums){
+            mp[n]++;
         }
-        for(auto y : mp){
-            if(y.second >1){
+        for(auto x : mp){
+            if (x.second >1){
                 return true;
             }
         }
-        return false;
+        return false; 
     }
 };
